@@ -1,0 +1,37 @@
+﻿<Window x:Class="Wpfsnookbarsystem.WinAdministrador"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Wpfsnookbarsystem"
+        mc:Ignorable="d"
+        Title="WinAdministrador" Height="450" Width="800"  
+        WindowStartupLocation="CenterScreen"
+        WindowState="Maximized" Background="#FFA2470E">
+    <Grid>
+        <Viewbox Stretch="Uniform">
+            <Grid Width="899" Height="499">
+                <Grid Height="450" Background="#FF009F00" Margin="20,24,20,25">
+
+                    <!-- Cabecalho  -->
+                    <Border Background="#FF00D000" Height="41" VerticalAlignment="Top">
+                        <Label Content="Produtos" FontSize="28" FontFamily="Arial Black" HorizontalAlignment="Left" Margin="10,0,0,1"/>
+                    </Border>
+                    <Button x:Name="btnVoltar" Content="Voltar" HorizontalAlignment="Left" Margin="0,41,0,0" VerticalAlignment="Top" FontFamily="Arial Black" FontSize="24" Width="99" Height="41" Click="btnVoltar_Click" Background="#FFC51111"/>
+                    <Button x:Name="btnAdicionar" Content="Adicionar" HorizontalAlignment="Left" Margin="254,376,0,0" VerticalAlignment="Top" Height="58" Width="342" FontSize="36" FontFamily="Arial Black" Click="btnAdicionar_Click" Background="#FF00D000"/>
+
+                    <!-- Área com scroll para os cards -->
+                    <Border Margin="50,64,30,89" Width="749"/>
+
+                </Grid>
+            </Grid>
+        </Viewbox>
+
+        
+        <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Margin="93,187,80,176">
+            <WrapPanel x:Name="panelProdutos" Orientation="Horizontal" HorizontalAlignment="Center" ItemWidth="320" ItemHeight="250" Margin="10"/>
+        </ScrollViewer>
+ 
+    </Grid>
+   
+</Window>

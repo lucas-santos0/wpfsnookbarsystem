@@ -1,0 +1,29 @@
+﻿<Window x:Class="Wpfsnookbarsystem.WinEditarProduto"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Wpfsnookbarsystem"
+        mc:Ignorable="d"
+        Title="WinEditarProduto"  Height="351" Width="819" WindowStartupLocation="CenterScreen"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        Topmost="True" Background="#FFA2470E">
+    <Grid>
+        <Border HorizontalAlignment="Center" Height="305" VerticalAlignment="Center" Width="780" Background="#FF009F00">
+            <Grid>
+                <!-- Campo do nome-->
+                <Label Content="Nome do Produto:" HorizontalAlignment="Left" VerticalAlignment="Top" FontFamily="Arial Black" FontSize="36" Margin="0,56,0,0"/>
+                <TextBox x:Name="txtNomeProduto" HorizontalAlignment="Left" Margin="368,61,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="402" Height="42" FontFamily="Arial Black" FontSize="36"/>
+                <!-- Campo do Valor-->
+                <Label Content="Valor:" HorizontalAlignment="Left" VerticalAlignment="Center" FontFamily="Arial Black" FontSize="36" Margin="237,0,0,0"/>
+                <TextBox x:Name="txtValorProduto" HorizontalAlignment="Left" Margin="368,0,0,0" TextWrapping="Wrap" VerticalAlignment="Center" Width="284" Height="42" FontFamily="Arial Black" FontSize="36"/>
+                <!-- Campo dos botoes-->
+                <Button x:Name="btnAtualizar" Content="ATUALIZAR" HorizontalAlignment="Left" Margin="535,208,0,0" VerticalAlignment="Top" FontFamily="Arial Black" FontSize="36" Height="65" Width="235" Click="btnAtualizar_Click" Background="#FF00D000"/>
+                <Button x:Name="btnCancelar" Content="CANCELAR" HorizontalAlignment="Left" Margin="10,208,0,0" VerticalAlignment="Top" FontFamily="Arial Black" FontSize="36" Height="65" Width="240" Click="btnCancelar_Click" Background="#FFC51111"/>
+                <Button x:Name="btnExcluir" Content="EXCLUIR" HorizontalAlignment="Center" Margin="0,208,0,0" VerticalAlignment="Top" FontFamily="Arial Black" FontSize="36" Height="65" Width="236" Click="btnExcluir_Click" Background="#FFC51111"/>
+            </Grid>
+        </Border>
+
+    </Grid>
+</Window>

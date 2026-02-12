@@ -1,0 +1,32 @@
+﻿<Window x:Class="Wpfsnookbarsystem.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Wpfsnookbarsystem"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800" 
+        WindowStartupLocation="CenterScreen"
+        WindowState="Maximized" Background="#FFA2470E"
+        >
+    <Viewbox Stretch="Uniform">
+        <Grid Width="899" Height="499">
+            <Grid Height="450" Background="#FF009F00" Margin="20,24,20,25">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="89*"/>
+                    <RowDefinition Height="61*"/>
+                </Grid.RowDefinitions>
+
+                <Label x:Name="___Sem_Nome__Copiar" Content="SNOOKBAR SYSTEM" HorizontalAlignment="Center" Margin="0,33,0,0" VerticalAlignment="Top" Width="800" FontSize="70" FontFamily="Arial Black" Height="87"/>
+
+                <Button x:Name="btnAtendente" Content="Começar Atendimentos" HorizontalAlignment="Center" Height="86" Margin="0,139,0,0" VerticalAlignment="Top" Width="640" Click="btnAtendente_Click" FontFamily="Arial Black" FontSize="48" Background="#FF00D000" BorderBrush="#FF2A6F2A" Foreground="Black"/>
+
+                <Button x:Name="btnAdimistrador" Content="Configurar Estoque" HorizontalAlignment="Center" Height="77" VerticalAlignment="Top" Width="640" Click="btnAdimistrador_Click" FontFamily="Arial Black" FontSize="48" Background="#FF00D000" Grid.Row="1" BorderBrush="#FF145E14"/>
+
+                <Button x:Name="btnFechar" Content="FECHAR" HorizontalAlignment="Center" Height="62" Margin="0,111,0,0" VerticalAlignment="Top" Width="193" Click="btnFechar_Click" FontFamily="Arial Black" FontSize="36" Background="#FFC51111" Grid.Row="1" BorderBrush="#FF6A1818"/>
+
+
+            </Grid>
+        </Grid>
+    </Viewbox>
+</Window>
